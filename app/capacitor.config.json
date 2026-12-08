@@ -1,0 +1,7 @@
+{
+  "appId": "br.com.juda.diarias",
+  "appName": "Diárias",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "backgroundColor": "#121a2c"
+}

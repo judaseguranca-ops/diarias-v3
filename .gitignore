@@ -1,0 +1,24 @@
+﻿.env
+.env.*
+!.env.example
+*.crt
+*.key
+*.pem
+*.dump
+*.sql
+senha-temporaria-admin.txt
+node_modules/
+.git/
+
+segredos/
+
+# Protecao adicional
+*.dump
+*.sql
+*.crt
+*.key
+*.pem
+*senha*
+*secret*
+*credential*
+*.backup*

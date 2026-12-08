@@ -1,0 +1,19 @@
+{
+  "name": "diarias-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "assets": "npx capacitor-assets generate --iconBackgroundColor #121a2c --splashBackgroundColor #121a2c",
+    "sync": "npx cap sync"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/cli": "^6.1.0",
+    "@capacitor/core": "^6.1.0",
+    "@capacitor/ios": "^6.1.0",
+    "@capacitor/push-notifications": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5"
+  }
+}
