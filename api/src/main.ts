@@ -21,7 +21,7 @@ async function main() {
     next();
   });
   app.useStaticAssets(process.env.WWW_DIR || join(__dirname, '..', '..', 'www'));
-  await app.listen(3000, '0.0.0.0');
+  await app.listen(Number(process.env.PORT) || 3000, '0.0.0.0');
   console.log('API no ar na porta 3000');
 }
 main();
