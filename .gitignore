@@ -22,3 +22,5 @@ segredos/
 *secret*
 *credential*
 *.backup*
+
+api/dist/
